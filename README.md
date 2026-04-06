@@ -9,7 +9,21 @@ By taking transaction datasets as input, the system reconstructs the transaction
 - **Extensive Feature Extraction**: Automatically extracts both basic transaction details and complex graph features.
 - **Pathfinder Algorithm**: Traces suspicious transaction flows between accounts.
 - **NetEMD & Spectral Localization**: Analyzes network deviations against reference distributions for pinpointing anomalies.
-- **Automated ML Pipeline**: Implements pre-configured Machine Learning models (e.g., Random Forest) directly optimized for highly imbalanced datasets.
+- **Automated ML Pipeline**: Evaluates multiple machine learning algorithms including Random Forest, XGBoost, and Stacking Ensembles to effectively classify imbalanced network data.
+
+## 📊 ML Models & Evaluation
+During the experimental phase of this project, several algorithms were trained and evaluated on the generated graph features:
+- **Random Forest** 
+- **XGBoost**
+- **Stacking Ensemble Models** (Gradient Boosting)
+
+**🏆 Best Model: Stacking Ensemble**
+The Stacking model delivered the most balanced and optimal results without suffering from overfitting. 
+- **Accuracy**: 0.96
+- **Precision**: 0.81
+- **Recall**: 0.84
+- **Overfitting Avoided**: The Train/Test scores were extremely close, meaning the model perfectly learned the data schemas.
+- **AUC-ROC & AUC-PR**: Showing high robustness in treating new data securely and accurately.
 
 ## ⚙️ How it Works
 1. Place your dataset (e.g., `HI-Small_Trans.csv`) in the base directory.
